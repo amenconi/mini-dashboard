@@ -1,2 +1,2 @@
 // Minimal ESLint configuration for workspace
-export default [];
+export default [{}];
