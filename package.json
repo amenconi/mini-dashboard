@@ -2,6 +2,7 @@
   "name": "mini-dashboard",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "description": "Personal metrics tracking dashboard",
   "scripts": {
     "dev": "pnpm -r --parallel dev",
